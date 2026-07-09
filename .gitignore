@@ -1,66 +1,113 @@
-# -------------------------
+# ==========================
 # Python
-# -------------------------
+# ==========================
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
 
+# ==========================
 # Virtual Environment
+# ==========================
 venv/
-.env/
-.venv/
-ENV/
 env/
+ENV/
+.venv/
 
+# ==========================
 # Environment Variables
+# ==========================
 .env
+.env.local
+.env.*
 
+# ==========================
 # Streamlit
+# ==========================
 .streamlit/secrets.toml
 
-# IDE
+# ==========================
+# VS Code
+# ==========================
 .vscode/
+
+# ==========================
+# PyCharm
+# ==========================
 .idea/
-*.swp
-*.swo
 
-# OS Files
-.DS_Store
-Thumbs.db
+# ==========================
+# Jupyter Notebook
+# ==========================
+.ipynb_checkpoints/
 
+# ==========================
 # Logs
+# ==========================
 *.log
+logs/
 
-# Distribution
+# ==========================
+# Build / Distribution
+# ==========================
 build/
 dist/
 *.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
 
-# Pytest
+# ==========================
+# Testing
+# ==========================
 .pytest_cache/
-
-# Coverage
 .coverage
+coverage.xml
 htmlcov/
+.tox/
+.nox/
 
-# Jupyter
-.ipynb_checkpoints/
-
-# Mypy
+# ==========================
+# Type Checkers
+# ==========================
 .mypy_cache/
+.pyre/
+.pytype/
 
-# Ruff
-.ruff_cache/
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
 
+# ==========================
+# Cache
+# ==========================
+.cache/
+.pycache/
+
+# ==========================
 # Temporary Files
+# ==========================
 *.tmp
-*.bak
+*.temp
+*.swp
 
-# SQLite
+# ==========================
+# Local Databases
+# ==========================
+*.db
 *.sqlite3
 
-# Streamlit Cache
-.streamlit/cache/
+# ==========================
+# Generated Reports
+# ==========================
+research_report_*.md
 
-# Misc
-.cache/
+# ==========================
+# Miscellaneous
+# ==========================
+*.bak
+*.orig
